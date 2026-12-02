@@ -1,0 +1,14 @@
+# Anchor Plural
+
+> Anchor Plural is a free iPhone app for plural systems, DID and OSDD systems included. It tracks who is fronting and keeps front history, notes between members, a journal, chat, polls and one safety plan the whole system shares. A button on its first screen reaches a crisis line in 46 countries, with a message the system wrote ahead of time. It opens Simply Plural exports (Simply Plural's servers shut down on 1 July 2026) and imports PluralKit, Octocon, Ampersand, Plural Star and Plural Log files. There is no account, no server and no analytics: everything stays on the phone. It reads in English, Spanish, German, French and Brazilian Portuguese. Free, with nothing to unlock. Published by Berrytree LLC.
+
+## Pages
+
+- [Home](https://anchorplural.org/): what the app does
+- [Moving on from Simply Plural](https://anchorplural.org/simply-plural/): what carries over from a Simply Plural export, and what is new
+- [Simply Plural alternatives for iPhone, compared](https://anchorplural.org/simply-plural-alternatives/): Anchor Plural beside the other apps people moved to
+- [Import](https://anchorplural.org/import/): what comes across from each of the six apps it reads
+- [PluralKit](https://anchorplural.org/pluralkit/): bringing a PluralKit system to the phone
+- [Support](https://anchorplural.org/support/): common questions
+- [Privacy policy](https://anchorplural.org/privacy/): it collects nothing
+- [App Store](https://apps.apple.com/us/app/anchor-plural-system-tracker/id6832101024): Anchor Plural: System Tracker

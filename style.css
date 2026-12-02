@@ -113,6 +113,14 @@ table.compare th, table.compare td { text-align: left; vertical-align: top; padd
 table.compare thead th { border-top: 0; padding-top: 0; font-size: 0.8125rem; font-weight: 600; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); }
 table.compare tbody th { width: 42%; padding-right: 1.25rem; font-weight: 600; }
 table.compare tbody tr:last-child > * { border-bottom: 1px solid var(--line); }
+/* The wider table on the comparison page: it scrolls sideways on a phone, the page never does */
+.scroll { overflow-x: auto; margin: 0 0 0.75rem; }
+.scroll:focus-visible { outline: 3px solid var(--teal); outline-offset: 3px; border-radius: 4px; }
+table.compare.wide { max-width: none; min-width: 44rem; font-size: 0.95rem; }
+table.compare.wide tbody th { width: 11rem; }
+table.compare.wide td { padding-right: 0.9rem; }
+table.compare.wide .sub { display: block; font-weight: 400; color: var(--muted); font-size: 0.875rem; margin-top: 0.15rem; }
+table.compare.wide tr.us > * { font-weight: 600; }
 
 /* Footer */
 footer.site { margin-top: 7rem; border-top: 1px solid var(--line); padding: 2.5rem 0 4rem; color: var(--muted); font-size: 1rem; }
