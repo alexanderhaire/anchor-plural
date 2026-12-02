@@ -50,6 +50,10 @@ header.site nav a:hover, header.site nav a[aria-current="page"] { text-decoratio
 .band .eyebrow { color: var(--on-band-muted); }
 .band .lede { color: var(--on-band-soft); max-width: 31rem; margin-bottom: 2.25rem; }
 .pill { display: inline-block; border: 1px solid var(--band-line); border-radius: 0.75rem; padding: 0.55rem 1rem; font-size: 1rem; color: var(--on-band-soft); }
+/* The line under the download button for people arriving from Simply Plural */
+.from { margin: 1.75rem 0 0; }
+.band a.pill { text-decoration: none; }
+.band a.pill:hover { color: var(--on-band); border-color: var(--on-band-soft); }
 /* The one button on the site: the download link, once there is one. Ink on off-white, never teal: teal is the help path. */
 .get-row { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem 1.1rem; margin: 0; }
 .closing .get-row { justify-content: center; margin: 0.25rem 0 1.5rem; }
@@ -101,6 +105,14 @@ ul.plain li { margin-bottom: 0.6rem; }
 .read p, .read ul.plain { max-width: 38rem; }
 .card { background: var(--surface); border: 1px solid var(--line); border-radius: 1.25rem; padding: 1.2rem 1.35rem; max-width: 38rem; }
 .card p:last-child { margin-bottom: 0; }
+.read > .eyebrow:first-child { margin-top: 2.5rem; }
+.read .eyebrow + h1 { margin-top: 0; }
+/* A side-by-side table: the Simply Plural page */
+table.compare { width: 100%; max-width: 38rem; border-collapse: collapse; font-size: 1.05rem; line-height: 1.45; }
+table.compare th, table.compare td { text-align: left; vertical-align: top; padding: 0.8rem 0; border-top: 1px solid var(--line); }
+table.compare thead th { border-top: 0; padding-top: 0; font-size: 0.8125rem; font-weight: 600; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); }
+table.compare tbody th { width: 42%; padding-right: 1.25rem; font-weight: 600; }
+table.compare tbody tr:last-child > * { border-bottom: 1px solid var(--line); }
 
 /* Footer */
 footer.site { margin-top: 7rem; border-top: 1px solid var(--line); padding: 2.5rem 0 4rem; color: var(--muted); font-size: 1rem; }
