@@ -6,7 +6,7 @@
 
 - [Home](https://anchorplural.org/): what the app does
 - [Moving on from Simply Plural](https://anchorplural.org/simply-plural/): what carries over from a Simply Plural export, and what is new
-- [Simply Plural alternatives for iPhone, compared](https://anchorplural.org/simply-plural-alternatives/): Anchor Plural beside the other apps people moved to
+- [Simply Plural alternatives for iPhone and Android, compared](https://anchorplural.org/simply-plural-alternatives/): Anchor Plural beside the other apps people moved to
 - [Import](https://anchorplural.org/import/): what comes across from each of the six apps it reads
 - [PluralKit](https://anchorplural.org/pluralkit/): bringing a PluralKit system to the phone
 - [Support](https://anchorplural.org/support/): common questions
